@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Classes_M3")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+dd0026bec2d48d5af9ad27a5fadb6c2186b1916b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bd80639b1d5723eafd95e025a7b4db7defaa2d74")]
 [assembly: System.Reflection.AssemblyProductAttribute("Classes_M3")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Classes_M3")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
